@@ -1,0 +1,337 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated SwiftKnot AI APK Builder user profile and quota counter.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 320
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "dailyBuildCount": {
+          "type": "integer"
+        },
+        "dailyQuotaResetDate": {
+          "type": "string",
+          "maxLength": 16,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "displayName",
+        "dailyBuildCount",
+        "dailyQuotaResetDate",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ApkProject": {
+      "title": "ApkProject",
+      "description": "Metadata and implementation plan for a user-generated Android application project.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "appName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "packageName": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120,
+          "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
+        },
+        "language": {
+          "type": "string",
+          "enum": ["kotlin", "java"]
+        },
+        "projectType": {
+          "type": "string",
+          "enum": [
+            "android_app",
+            "game_2d",
+            "game_3d",
+            "utility_app",
+            "educational_app",
+            "business_app"
+          ]
+        },
+        "minSdk": {
+          "type": "integer"
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 4000
+        },
+        "planSummary": {
+          "type": "string",
+          "maxLength": 6000
+        },
+        "iconDataUrl": {
+          "type": "string",
+          "maxLength": 16000
+        },
+        "fileCount": {
+          "type": "integer"
+        },
+        "totalSizeBytes": {
+          "type": "integer"
+        },
+        "latestBuildId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "latestBuildStatus": {
+          "type": "string",
+          "enum": [
+            "generated",
+            "queued",
+            "building",
+            "repairing",
+            "success",
+            "failed",
+            "cancelled",
+            "unconfigured"
+          ]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "appName",
+        "packageName",
+        "language",
+        "projectType",
+        "minSdk",
+        "prompt",
+        "planSummary",
+        "iconDataUrl",
+        "fileCount",
+        "totalSizeBytes",
+        "latestBuildStatus",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ApkProjectFile": {
+      "title": "ApkProjectFile",
+      "description": "Individual generated Android source, manifest, XML resource, or Gradle file.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "projectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "content": {
+          "type": "string",
+          "maxLength": 150000
+        },
+        "fileKind": {
+          "type": "string",
+          "enum": ["source", "manifest", "gradle", "layout", "drawable", "values", "other"]
+        },
+        "sizeBytes": {
+          "type": "integer"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "projectId",
+        "ownerId",
+        "path",
+        "content",
+        "fileKind",
+        "sizeBytes",
+        "updatedAt"
+      ]
+    },
+    "ApkBuildRecord": {
+      "title": "ApkBuildRecord",
+      "description": "Build execution record and repair summary for an Android project.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "projectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "provider": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "queued",
+            "building",
+            "repairing",
+            "success",
+            "failed",
+            "cancelled",
+            "unconfigured"
+          ]
+        },
+        "stage": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "attempt": {
+          "type": "integer"
+        },
+        "maxAttempts": {
+          "type": "integer"
+        },
+        "logsSummary": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "errorMessage": {
+          "type": "string",
+          "maxLength": 8000
+        },
+        "repairSummary": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "artifactAvailable": {
+          "type": "boolean"
+        },
+        "artifactSizeBytes": {
+          "type": "integer"
+        },
+        "versionName": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "buildType": {
+          "type": "string",
+          "enum": ["debug"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "projectId",
+        "ownerId",
+        "provider",
+        "status",
+        "stage",
+        "attempt",
+        "maxAttempts",
+        "logsSummary",
+        "errorMessage",
+        "repairSummary",
+        "artifactAvailable",
+        "artifactSizeBytes",
+        "versionName",
+        "buildType",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and daily quota metadata."
+    },
+    "/apkProjects/{projectId}": {
+      "schema": { "$ref": "#/entities/ApkProject" },
+      "description": "User-owned Android APK Builder project metadata."
+    },
+    "/apkProjects/{projectId}/files/{fileId}": {
+      "schema": { "$ref": "#/entities/ApkProjectFile" },
+      "description": "Generated Android source and resource files belonging to a project."
+    },
+    "/apkProjects/{projectId}/builds/{buildId}": {
+      "schema": { "$ref": "#/entities/ApkBuildRecord" },
+      "description": "Build execution logs, repair diagnostics, and artifact metadata."
+    }
+  }
+}

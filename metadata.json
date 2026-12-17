@@ -1,0 +1,6 @@
+{
+  "name": "ToolNova",
+  "description": "Smart Free Tools. One Simple Place. Fast, privacy-friendly browser tools for images, text, calculations, and everyday tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

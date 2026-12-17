@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://swiftknot.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://swiftknot.pages.dev/all-tools</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/image-tools</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://swiftknot.pages.dev/text-tools</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://swiftknot.pages.dev/calculators</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://swiftknot.pages.dev/pdf-tools</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://swiftknot.pages.dev/image-compressor</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/image-resizer</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/image-format-converter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/word-counter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/case-converter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/text-reverser</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://swiftknot.pages.dev/json-formatter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/base64-encoder-decoder</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/age-calculator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/percentage-calculator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/bmi-calculator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/unit-converter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/qr-code-generator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/password-generator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/color-picker</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/apk-builder</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://swiftknot.pages.dev/apk-builder/docs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://swiftknot.pages.dev/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://swiftknot.pages.dev/contact</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://swiftknot.pages.dev/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://swiftknot.pages.dev/terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://swiftknot.pages.dev/disclaimer</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+</urlset>
